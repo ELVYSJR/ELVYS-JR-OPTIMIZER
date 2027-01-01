@@ -1,5 +1,6 @@
 # ELVYS-JR-OPTIMIZER
-se quiser APOIAR o desenvolvimento independente, CHAVE PIX: 0eb11a6b-daa6-40de-aa74-0bc6938bd882
+se quiser APOIAR o desenvolvimento independente, 
+CHAVE PIX: 0eb11a6b-daa6-40de-aa74-0bc6938bd882
 ELVYS JR OPTIMIZER v4.6 (PURPLE EDITION) — suíte modular em PowerShell para Windows 10/11 criada por ELVYS JR (Discord: whiteblue60hz), focada em desempenho, limpeza, praticidade (QoL) e reversibilidade ([U]) preservando Defender, Store, Xbox e anti-cheats. Projeto 100% gratuito
 Vai em arquivo .rar já pronto: basta extrair (senha: ELVYS) e executar Abrir.bat como Administrador.
 Na v4.6, reúne 26 ajustes de otimização e limpeza (temporários, shaders, navegadores mantendo logins,
